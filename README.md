@@ -8,16 +8,15 @@
 </a></div>
 
 > ## I'm Joshith Reddy Gopidi. 
-> CS Undergrad, **Developer**, **Designer** and an avid learner.
+> MBA grad, **Developer**, **Designer** and an avid learner.
 
 <img width="45%" align="right" alt="Github Image" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
- - 👋 I am Currently learning Backend Web-dev and UI/UX designing
- - 🌐 I am Exploring Open source projects while building on Web-Dev and Python. 
- - 💭 I am always up for hackathons, Lets git it done !
- - 💬 Ask me about Frontend Web-Dev and Figma Designing :) 
- - ⚡ Fun fact : I love networking and meeting new people !
-
+ - 👋 MBA Grad from SBM, NMIMS, with dual majors in Marketing and Business Analytics.
+ - 🌐 Exploring the intersection of technology, business and innovation.
+ - 💭 Always up for hackathons, new ideas and building something exciting. Let's git it done!
+ - 💬 Ask me about technology, business and things I'm currently exploring :)
+ - ⚡ Fun fact: I love travelling, motorcycles and meeting new people!
  
 <div>
 <!-- <img src="https://github-readme-activity-graph-1.josr3.repl.co/graph?username=jos-re&theme=radical&bg_color=00000000&point=00000000&line=FC6401&hide_border=true&custom_title=Keep+Exploring,+Learning+and+Contributing+away...&color=969696&area=true&area_color=FC6401"> -->
